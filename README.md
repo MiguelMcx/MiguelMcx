@@ -1,61 +1,141 @@
 <div align="center">
 
-# Hola, soy Miguel 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B120E,55:134E4A,100:5EEAD4&height=240&section=header&text=Miguel%20Mac%C3%ADas&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=IA%20aplicada%20%C2%B7%20Automatizaci%C3%B3n%20%C2%B7%20Desarrollo%20de%20producto&descAlignY=58&descSize=18" width="100%" alt="Miguel Macías — IA aplicada, automatización y desarrollo de producto"/>
 
-**Desarrollador de aplicaciones multiplataforma (DAM)** · Android / Kotlin · TypeScript · IA y Big Data
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0D9488&center=true&vCenter=true&width=820&height=50&lines=Construyo+RAG+con+citas+verificables;Visi%C3%B3n+artificial+en+local%2C+solo+CPU;Automatizaciones+que+corren+solas+en+mi+homelab;Buscando+pr%C3%A1cticas+%2F+junior+de+IA+en+M%C3%A1laga+o+remoto" alt="Construyo RAG con citas verificables · Visión artificial en local · Automatizaciones en mi homelab"/>
 
-📍 España · 🔎 Buscando mi primera oportunidad como **Junior Developer**
+[![Portafolio](https://img.shields.io/badge/Portafolio-miguelmacias.dev-0B120E?style=for-the-badge&logo=astro&logoColor=5EEAD4)](https://miguelmacias.dev)
+![Málaga](https://img.shields.io/badge/%F0%9F%93%8D_M%C3%A1laga%2C_Espa%C3%B1a-134E4A?style=for-the-badge)
+![Buscando](https://img.shields.io/badge/Buscando-pr%C3%A1cticas_%2F_junior_IA-E8C48A?style=for-the-badge&logoColor=0B120E)
 
-🌐 Portafolio: [miguelmacias.dev](https://miguelmacias.dev)
+</div>
+
+```yaml
+nombre: Miguel Macías
+formación: DAM + especialización en Inteligencia Artificial y Big Data
+foco: [RAG con citas, visión artificial local, automatización]
+forma_de_trabajar: medir antes de afirmar · local y privado · guiado por especificaciones
+buscando: prácticas / primer puesto junior de IA y automatización (Málaga o remoto)
+```
+
+---
+
+## 🤖 Empieza por aquí — IA y automatización
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ⚓ [rag-tropa-marineria](https://github.com/MiguelMcx/rag-tropa-marineria)
+**RAG con citas verificables**
+
+Responde sobre la convocatoria 2026 de Tropa y Marinería citando la página exacta del BOE, y se abstiene cuando no hay evidencia.
+
+📊 Evaluación propia de 40 preguntas: **Top-4 97 % · MRR 0,84**
+
+![Python](https://img.shields.io/badge/Python-0B120E?style=flat-square&logo=python&logoColor=5EEAD4)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-134E4A?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-134E4A?style=flat-square&logo=googlegemini&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 👁️ [Blurred-Faces](https://github.com/MiguelMcx/Blurred-Faces)
+**Visión artificial en local**
+
+Difuminado de rostros en tiempo real desde la webcam. Solo CPU y sin enviar ningún dato fuera del equipo.
+
+🔒 Privacidad por diseño: todo ocurre en tu máquina.
+
+![Python](https://img.shields.io/badge/Python-0B120E?style=flat-square&logo=python&logoColor=5EEAD4)
+![OpenCV](https://img.shields.io/badge/OpenCV-134E4A?style=flat-square&logo=opencv&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX_YuNet-134E4A?style=flat-square&logo=onnx&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 [moodle-task-sync](https://github.com/MiguelMcx/moodle-task-sync)
+**Automatización en uso real**
+
+Extrae tareas, entregas y notas de Moodle, las sincroniza con Notion y me manda el resumen por Telegram.
+
+🏠 Dockerizado y corriendo en un equipo pequeño en casa.
+
+![Python](https://img.shields.io/badge/Python-0B120E?style=flat-square&logo=python&logoColor=5EEAD4)
+![Playwright](https://img.shields.io/badge/Playwright-134E4A?style=flat-square&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-134E4A?style=flat-square&logo=docker&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔭 Ahora mismo
+**Lo que estoy construyendo**
+
+- 🎓 Especialización en **IA y Big Data**, con foco en IA local.
+- 🎬 Pipeline privado de Shorts automáticos: Gemini + aprobación por Telegram + render con Remotion en mi homelab.
+- 🧩 **Speclyra**: skills de Claude Code para desarrollo guiado por especificaciones (SDD) con MCP · [sandbox público](https://github.com/MiguelMcx/speclyra-sandbox)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠️ También he construido
+
+| Proyecto | Qué es | Stack |
+|---|---|---|
+| 🥪 **[Illo Un Campero](https://illouncampero.vercel.app)** | TFG: pedidos online completos con pagos y seguimiento en tiempo real. [Web](https://github.com/illoUnCampero/Illo-UnCamperoWeb) · [API](https://github.com/illoUnCampero/Illo-UnCamperoBackend) · [Android](https://github.com/illoUnCampero/Illo-UnCamperoMovil) | Angular 20 · Spring Boot · Kotlin · Stripe |
+| 📱 **[Pateo](https://github.com/FlexRival/pateo)** | App móvil desarrollada dentro de la organización FlexRival | Expo · React Native · Supabase |
+| 🌐 **[Portafolio](https://github.com/MiguelMcx/Portafolio)** | miguelmacias.dev, en español e inglés | Astro · Tailwind CSS |
+| ⌚ [PointCounter](https://github.com/MiguelMcx/PointCounter) | Marcador de pádel/tenis para Wear OS y Android, con tests y CI | Kotlin · Jetpack Compose |
+
+---
+
+## 🧰 Stack
+
+<div align="center">
+
+**IA y automatización**
+
+![RAG](https://img.shields.io/badge/RAG-0B120E?style=for-the-badge&logoColor=5EEAD4)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-134E4A?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-134E4A?style=for-the-badge&logo=opencv&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-134E4A?style=for-the-badge&logo=onnx&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-134E4A?style=for-the-badge&logo=playwright&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-134E4A?style=for-the-badge&logo=n8n&logoColor=white)
+
+**Lenguajes, producto y herramientas**
+
+<img src="https://skillicons.dev/icons?i=py,ts,java,kotlin,angular,astro,react&theme=dark&perline=7" alt="Python, TypeScript, Java, Kotlin, Angular, Astro y React"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=spring,postgres,supabase,docker,linux,git,githubactions&theme=dark&perline=7" alt="Spring, PostgreSQL, Supabase, Docker, Linux, Git y GitHub Actions"/>
 
 </div>
 
 ---
 
-## Sobre mí
+## 📊 GitHub en números
 
-Me encanta la lógica detrás del software y ver cómo mis líneas de código cobran vida en dispositivos móviles y de escritorio. Me he formado en DAM, ahora curso una especialización en **Inteligencia Artificial y Big Data**, y ya construyo proyectos completos: de una app para Wear OS con CI y tests a una API con base de datos en la nube.
+<div align="center">
 
-- 🔭 **Ahora:** mejorando [Point Counter](https://github.com/MiguelMcx/PointCounter), un marcador libre para deportes de raqueta
-- 🌱 **Aprendiendo:** Inteligencia Artificial y Big Data (especialización), Spring Boot y React
-- 🎯 **Objetivo:** primer puesto como Junior Developer y proyectos interesantes en los que poder ayudar
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MiguelMcx&show_icons=true&hide=stars,issues&hide_rank=true&locale=es&bg_color=0B120E&title_color=5EEAD4&text_color=FFFFFF&icon_color=E8C48A&hide_border=true" alt="Estadísticas de GitHub de MiguelMcx"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiguelMcx&layout=compact&langs_count=6&locale=es&bg_color=0B120E&title_color=5EEAD4&text_color=FFFFFF&hide_border=true" alt="Lenguajes más usados por MiguelMcx"/>
 
-## Proyectos destacados
-
-### ⌚ [Point Counter](https://github.com/MiguelMcx/PointCounter) · Wear OS + Android
-
-Marcador de pádel y tenis para el reloj: puntos, juegos, sets, tie-break y punto de oro, con el marcador replicado en vivo en el móvil. Sin anuncios, sin cuenta y sin datos que salgan del dispositivo. La lógica vive en un módulo independiente con tests y CI.
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Wear OS](https://img.shields.io/badge/Wear_OS-4285F4?style=flat-square&logo=wearos&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-[![Web](https://img.shields.io/badge/Web-Ver_demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://point-counter-lake.vercel.app)
-
-<img src="https://raw.githubusercontent.com/MiguelMcx/PointCounter/HEAD/docs/capturas/03-marcador.png" alt="Marcador de Point Counter" width="220">
-
-### 📱 [Pateo](https://github.com/FlexRival/pateo) · App móvil
-
-App móvil con Expo y React Native, con landing propia y Supabase, desarrollada dentro de la organización FlexRival.
-
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-
-### 🥪 Illo Un Campero · TFG (Web + API + App Android)
-Sistema completo de pedidos online para un negocio de camperos, desarrollado como Trabajo de Fin de Grado en DAM junto a dos compañeros.
-
-- 🌐 [**Web**](https://github.com/illoUnCampero/Illo-UnCamperoWeb) · Angular 20, Supabase Auth, Stripe · [demo en vivo](https://illouncampero.vercel.app)
-- ⚙️ [**API**](https://github.com/illoUnCampero/Illo-UnCamperoBackend) · Spring Boot 3.4, Java 21, PostgreSQL, Stripe, notificaciones push
-- 📱 [**App Android**](https://github.com/illoUnCampero/Illo-UnCamperoMovil) · Kotlin, Jetpack Compose, seguimiento de pedidos en tiempo real
-- 🎞️ [**Presentación**](https://github.com/illoUnCampero/illouncampero_Presentacion)
+</div>
 
 ---
 
-## Stack
+<div align="center">
 
-| Área | Tecnologías |
-|---|---|
-| **Móvil** | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) |
-| **Backend** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
-| **Base DAM** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **Herramientas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
+### 📬 ¿Hablamos?
+
+Busco prácticas o un primer puesto junior de **IA y automatización** en Málaga o en remoto.
+
+[![Escríbeme desde mi portafolio](https://img.shields.io/badge/miguelmacias.dev-Escr%C3%ADbeme-0B120E?style=for-the-badge&logo=astro&logoColor=5EEAD4)](https://miguelmacias.dev)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,55:134E4A,100:0B120E&height=120&section=footer&text=Gracias%20por%20pasarte%20%F0%9F%91%8B&fontSize=28&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Gracias por pasarte"/>
+
+</div>
