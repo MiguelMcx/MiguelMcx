@@ -122,7 +122,7 @@ Extrae tareas, entregas y notas de Moodle, las sincroniza con Notion y me manda 
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=MiguelMcx&show_icons=true&hide=stars,issues&hide_rank=true&locale=es&bg_color=0B120E&title_color=5EEAD4&text_color=FFFFFF&icon_color=E8C48A&hide_border=true" alt="Estadísticas de GitHub de MiguelMcx"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiguelMcx&layout=compact&langs_count=6&locale=es&bg_color=0B120E&title_color=5EEAD4&text_color=FFFFFF&hide_border=true" alt="Lenguajes más usados por MiguelMcx"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MiguelMcx&layout=compact&langs_count=6&exclude_repo=PointCounter&locale=es&bg_color=0B120E&title_color=5EEAD4&text_color=FFFFFF&hide_border=true" alt="Lenguajes más usados por MiguelMcx"/>
 
 </div>
 
