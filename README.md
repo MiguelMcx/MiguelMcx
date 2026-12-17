@@ -87,10 +87,10 @@ Extrae tareas, entregas y notas de Moodle, las sincroniza con Notion y me manda 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
+| 🍷 **[Mainake XXI](https://mainakexxi.es)** | Web corporativa y catálogo en uso para una distribuidora de vinos para hostelería en Málaga | Next.js · TypeScript · Tailwind CSS |
 | 🥪 **[Illo Un Campero](https://illouncampero.vercel.app)** | TFG: pedidos online completos con pagos y seguimiento en tiempo real. [Web](https://github.com/illoUnCampero/Illo-UnCamperoWeb) · [API](https://github.com/illoUnCampero/Illo-UnCamperoBackend) · [Android](https://github.com/illoUnCampero/Illo-UnCamperoMovil) | Angular 20 · Spring Boot · Kotlin · Stripe |
 | 📱 **[Pateo](https://github.com/FlexRival/pateo)** | App móvil desarrollada dentro de la organización FlexRival | Expo · React Native · Supabase |
 | 🌐 **[Portafolio](https://github.com/MiguelMcx/Portafolio)** | miguelmacias.dev, en español e inglés | Astro · Tailwind CSS |
-| ⌚ [PointCounter](https://github.com/MiguelMcx/PointCounter) | Marcador de pádel/tenis para Wear OS y Android, con tests y CI | Kotlin · Jetpack Compose |
 
 ---
 
