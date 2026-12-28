@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0D9488&center=true&vCenter=true&width=820&height=50&lines=Construyo+RAG+con+citas+verificables;Visi%C3%B3n+artificial+en+local%2C+solo+CPU;Automatizaciones+que+corren+solas+en+mi+homelab;Buscando+pr%C3%A1cticas+%2F+junior+de+IA+en+M%C3%A1laga+o+remoto" alt="Construyo RAG con citas verificables · Visión artificial en local · Automatizaciones en mi homelab"/>
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-miguelmacias.dev-0B120E?style=for-the-badge&logo=astro&logoColor=5EEAD4)](https://miguelmacias.dev)
+[![Portafolio](https://img.shields.io/badge/Portafolio-miguelmacias.dev-0B120E?style=for-the-badge&logo=astro&logoColor=5EEAD4)](https://github.com/MiguelMcx/Portafolio)
 ![Málaga](https://img.shields.io/badge/%F0%9F%93%8D_M%C3%A1laga%2C_Espa%C3%B1a-134E4A?style=for-the-badge)
 ![Buscando](https://img.shields.io/badge/Buscando-pr%C3%A1cticas_%2F_junior_IA-E8C48A?style=for-the-badge&logoColor=0B120E)
 
@@ -75,7 +75,7 @@ Extrae tareas, entregas y notas de Moodle, las sincroniza con Notion y me manda 
 
 - 🎓 Especialización en **IA y Big Data**, con foco en IA local.
 - 🎬 Pipeline privado de Shorts automáticos: Gemini + aprobación por Telegram + render con Remotion en mi homelab.
-- 🧩 **Speclyra**: skills de Claude Code para desarrollo guiado por especificaciones (SDD) con MCP · [sandbox público](https://github.com/MiguelMcx/speclyra-sandbox)
+- 🧩 **Speclyra**: skills de Claude Code para desarrollo guiado por especificaciones (SDD) con MCP · [sandbox público](https://github.com/MiguelMcx/Speclyra)
 
 </td>
 </tr>
@@ -87,8 +87,8 @@ Extrae tareas, entregas y notas de Moodle, las sincroniza con Notion y me manda 
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| 🍷 **[Mainake XXI](https://mainakexxi.es)** | Web corporativa y catálogo en uso para una distribuidora de vinos para hostelería en Málaga | Next.js · TypeScript · Tailwind CSS |
-| 🥪 **[Illo Un Campero](https://illouncampero.vercel.app)** | TFG: pedidos online completos con pagos y seguimiento en tiempo real. [Web](https://github.com/illoUnCampero/Illo-UnCamperoWeb) · [API](https://github.com/illoUnCampero/Illo-UnCamperoBackend) · [Android](https://github.com/illoUnCampero/Illo-UnCamperoMovil) | Angular 20 · Spring Boot · Kotlin · Stripe |
+| 🍷 **[Mainake XXI](https://github.com/MiguelMcx/mainake)** | Web corporativa y catálogo en uso para una distribuidora de vinos para hostelería en Málaga | Next.js · TypeScript · Tailwind CSS |
+| 🥪 **[Illo Un Campero](https://github.com/illoUnCampero/Illo-UnCamperoWeb)** | TFG: pedidos online completos con pagos y seguimiento en tiempo real. [Web](https://github.com/illoUnCampero/Illo-UnCamperoWeb) · [API](https://github.com/illoUnCampero/Illo-UnCamperoBackend) · [Android](https://github.com/illoUnCampero/Illo-UnCamperoMovil) | Angular 20 · Spring Boot · Kotlin · Stripe |
 | 📱 **[Pateo](https://github.com/FlexRival/pateo)** | App móvil desarrollada dentro de la organización FlexRival | Expo · React Native · Supabase |
 | 🌐 **[Portafolio](https://github.com/MiguelMcx/Portafolio)** | miguelmacias.dev, en español e inglés | Astro · Tailwind CSS |
 
@@ -134,7 +134,7 @@ Extrae tareas, entregas y notas de Moodle, las sincroniza con Notion y me manda 
 
 Busco prácticas o un primer puesto junior de **IA y automatización** en Málaga o en remoto.
 
-[![Escríbeme desde mi portafolio](https://img.shields.io/badge/miguelmacias.dev-Escr%C3%ADbeme-0B120E?style=for-the-badge&logo=astro&logoColor=5EEAD4)](https://miguelmacias.dev)
+[![Escríbeme desde mi portafolio](https://img.shields.io/badge/miguelmacias.dev-Escr%C3%ADbeme-0B120E?style=for-the-badge&logo=astro&logoColor=5EEAD4)](https://github.com/MiguelMcx/Portafolio)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5EEAD4,55:134E4A,100:0B120E&height=120&section=footer&text=Gracias%20por%20pasarte%20%F0%9F%91%8B&fontSize=28&fontColor=FFFFFF&animation=fadeIn" width="100%" alt="Gracias por pasarte"/>
 
